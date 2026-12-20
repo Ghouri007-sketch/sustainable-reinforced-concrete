@@ -7,6 +7,11 @@ How can a reinforced concrete structure use fewer resources and produce fewer em
 
 Our seminar project examines that question at three scales. At the mix level, we compare lower-clinker binders with the concrete they would replace. At the member level, we consider the amount of concrete and reinforcement needed to carry the design loads. At the end of service life, we examine which components and materials can be recovered.
 
+## Project files
+
+- [Read the seminar paper (PDF, 9 pages)](report/Seminar-Paper.pdf)
+- [Download the presentation (PowerPoint, 15 slides)](presentation/Reinforced-Concrete.pptx?raw=true)
+
 ## How we compare alternatives
 
 | Engineering decision | What we check |
